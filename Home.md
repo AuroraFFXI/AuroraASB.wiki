@@ -3,7 +3,7 @@ More wiki pages to come! Check back here often!
 
 AuroraASB is the <u>Hard Core FFXI private server</u>, where the most defining factor of here vs. other private servers is that when you die, your current job goes back to Level 1!
 
-[Basic information about the server](https://github.com/Aurasplash/AuroraASB/wiki/Server-Info).
+[Basic information about the server](https://github.com/AuroraFFXI/AuroraASB/wiki/Server-Info).
 
 Read the [Rules](https://github.com/Aurasplash/AuroraASB/wiki/Rules)!
 
