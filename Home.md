@@ -5,7 +5,7 @@ AuroraASB is the <u>Hard Core FFXI private server</u>, where the most defining f
 
 [Basic information about the server](https://github.com/AuroraFFXI/AuroraASB/wiki/Server-Info).
 
-Read the [Rules](https://github.com/Aurasplash/AuroraASB/wiki/Rules)!
+Read the [Rules](https://github.com/AuroraFFXI/AuroraASB/wiki/Rules)!
 
 Check out our [Custom EXP System](https://github.com/Aurasplash/AuroraASB/wiki/EXP-Stuffs).
 
