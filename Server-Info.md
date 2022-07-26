@@ -17,7 +17,7 @@ Server updates will usually happen after LSB has adjusted for Retail version upd
 * GoV/FoV: Disabled
 * Caskets: Disabled
 * Gobbie Box: Disabled
-* HELM: Custom, [click here for more information](https://github.com/Aurasplash/AuroraASB/wiki/HELM)
+* HELM: Custom, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/HELM)
 * Fishing/Digging Fatigue: Enabled
 * Chest/Coffer: Modern Illusion
 * Land Kings: NQ Timed, HQ Force Pop
@@ -30,9 +30,9 @@ Server updates will usually happen after LSB has adjusted for Retail version upd
 * Magic Damage Formula: Classic
 * Base to Secondary Stat Ratio: 0.5
 * Fast Travel: Mostly Disabled, see following section
-* EXP Rate: 100% Custom, [click here for more information](https://github.com/Aurasplash/AuroraASB/wiki/EXP-Stuffs)
+* EXP Rate: 100% Custom, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/EXP-Stuffs)
 * Fame: Classic
-* Level Sync: Enabled with restrictions, [click here for more information](https://github.com/Aurasplash/AuroraASB/wiki/EXP-Stuffs#level-sync)
+* Level Sync: Enabled with restrictions, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/EXP-Stuffs#level-sync)
 * Gear Scaling: Disabled
 * Widescan: Classic
 * Speed: Classic
@@ -40,7 +40,7 @@ Server updates will usually happen after LSB has adjusted for Retail version upd
 * Signet Bonus: Classic, see following section
 * Mission BCNMs: Capped
 * Merits: Modern
-* Crafting: Custom, [click here for more information](https://github.com/Aurasplash/AuroraASB/wiki/Crafting)
+* Crafting: Custom, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/Crafting)
 * Gardening: Enabled
 * Fishing: Enabled
 * Mob Despawn: Disabled
