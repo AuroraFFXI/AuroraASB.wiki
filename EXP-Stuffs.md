@@ -46,7 +46,7 @@ Ring | Charges | EXP Bonus | Duration | Level Range | How to Get
 Chariot Band | 7 | 25% | 1 Hour | 1-24 | 500 CP
 Empress Band | 7 | 25% | 2 Hours | 20-49 | 1000 CP
 Emperor Band | 3 | 25% | 5 Hours | 45-74 | 2000 CP
-Anniversary Ring | 10 | 50% | 2.5 Hours | 1-75 | n/a
+Anniversary Ring | 10 | 50% | 2.5 Hours | 1-75 | Beta Testing
 
 <!--EndFragment-->
 </body>
