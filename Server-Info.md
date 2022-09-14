@@ -1,5 +1,5 @@
 # Server IP to connect to Aurora
-`ffxi.aurorahcs.com`
+`--server ffxi.aurorahcs.com`
 
 [Our Website](http://aurorahcs.com/)
 
