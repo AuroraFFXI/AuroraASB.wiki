@@ -1,4 +1,4 @@
-Welcome to the AuroraASB wiki! We currently use the AirSkyBoat codebase for the foundation of our base code (to provide for a more 75 era accurate server).  This wiki explains all of the custom features of AuroraASB.
+Welcome to the AuroraASB wiki! We currently use the [AirSkyBoat codebase](https://github.com/AirSkyBoat/AirSkyBoat) for the foundation of our base code (to provide for a more 75 era accurate server).  This wiki explains all of the custom features of AuroraASB.
 More wiki pages to come! Check back here often!
 
 AuroraASB is the <u>Hard Core FFXI private server</u>, where the most defining factor of here vs. other private servers is that when you die, your current job goes back to Level 1!
