@@ -9,7 +9,7 @@ At any map vendor, you can pay gil to instantly relevel your jobs.
 * The minimum requirement is to die at level 10+ on your current job
 * The NPC will level you to 10, 20, 30, 40, 50 60, 65, 70 and 75 if you have died at one of those levels or higher
 * The amount of gil is based on the level you are going to and what the highest death for that job was
-* You **must** trade the exact amount of gil the NPC is requesting
+* You **must** trade the **EXACT** amount of gil the NPC is requesting
 * You can talk to a map vendor OR use the [custom GM command](https://github.com/AuroraFFXI/AuroraASB/wiki/Custom-Commands)  **!relevel** to see what your current options are for releveling.
 
 # Level Sync
