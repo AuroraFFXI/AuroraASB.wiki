@@ -35,7 +35,7 @@ Server updates will usually happen after LSB has adjusted for Retail version upd
 * Level Sync: Enabled with restrictions, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/EXP-Stuffs#level-sync)
 * Gear Scaling: Disabled
 * Widescan: Classic
-* Speed: Classic
+* Speed: 70
 * Skillups: Classic
 * Signet Bonus: Classic, see following section
 * Mission BCNMs: Capped
