@@ -20,3 +20,6 @@ Mob skills/spells that would normally inflict instant death upon a player have b
 # Starting Area Mob Levels
 All mobs in the immediate areas surrounding the 3 kingdoms (Bastok/San d'Oria/Windurst) scale up in level the farther away from the kingdoms you wander.
  * Example: Quadavs in South Gustaberg are usually levels 3-8, which is a large range, so they are now 3 tiers (3-5, 4-6, 6-7) depending how far away you are.
+
+# Non-monster sources of experience points
+All sources from which you would normally earn experience points (quests, missions, battlefields, items) will now instead give conquest points. 
