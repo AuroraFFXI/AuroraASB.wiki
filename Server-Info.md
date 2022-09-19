@@ -15,7 +15,7 @@ Server updates will usually happen after LSB has adjusted for Retail version upd
 * Audolin WS Changes: Disabled
 * Trust: Disabled, for now, see following section for information on possible implementation
 * GoV/FoV: Disabled
-* Caskets: Disabled
+* Caskets: Enabled
 * Gobbie Box: Disabled
 * HELM: Custom, [click here for more information](https://github.com/AuroraFFXI/AuroraASB/wiki/HELM)
 * Fishing/Digging Fatigue: Enabled
