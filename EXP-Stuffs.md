@@ -35,7 +35,11 @@ Remember, the amount TNL increases exponentially every level, so 185 EXP to a le
 I hope that all made sense.
 
 # EXP Rings
-Dedication effects have also gone through some changes so that there are viable options at all levels. Instead of having an EXP cap to determine when the Dedication effect wears off, they have a fixed duration but have a level range. If EXP is obtained from a Dedication effect outside of it's level range, the effect will expire early. Characters may also carry one ring of each type, but are still limited to 1 new ring or recharge per week.
+Dedication effects have also gone through some changes so that there are viable options at all levels. 
+* Instead of having an EXP cap to determine when the Dedication effect wears off, they have a fixed duration but have a level range. 
+* If EXP is obtained from a Dedication effect outside of its level range, the effect will expire early. 
+* Characters may also carry one ring of each type, but are still limited to 1 new ring or recharge per week.
+* While under the effect of Dedication, you are exempt from the level sync gap in the same way as people releveling a job. **Use those rings wisely!**
 
 <html>
 <body>
