@@ -7,6 +7,6 @@ Custom GM commands for all players:
 * `!showcp` = Enables display of the amount of Conquest Points (CP) gained after a kill. 
     * Use command again to disable display. 
     * Standard rules for accrual of CP still apply.
-* `!showis` = Enables display of the amount of Imperial Sanction points gained after a kill. 
+* `!showis` = Enables display of the amount of Imperial Sanction (IS) points gained after a kill. 
     * Use command again to disable display. 
     * Standard rules for accrual of IS still apply. 
